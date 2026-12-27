@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMM Panel - POP PUNK MARKET ♡</title>
+
+    <!-- CSS SMM PANEL -->
+    <link rel="stylesheet" href="../layanan css/smm.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            ♡ POP PUNK <span>SMM</span>
+        </div>
+
+        <button id="menuBtn" class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-title">
+            MENU SMM PANEL
+
+            <button id="closeBtn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <a href="#home">
+            <i class="fa-solid fa-house"></i> Beranda
+        </a>
+
+        <a href="#services">
+            <i class="fa-solid fa-layer-group"></i> Layanan
+        </a>
+
+        <a href="#order">
+            <i class="fa-solid fa-cart-shopping"></i> Pemesanan
+        </a>
+
+        <a href="#contact">
+            <i class="fa-solid fa-headset"></i> Bantuan
+        </a>
+
+        <a href="../form/login.html">
+            <i class="fa-solid fa-right-to-bracket"></i> Login
+        </a>
+
+        <a href="../form/pendaftaran.html">
+            <i class="fa-solid fa-user-plus"></i> Daftar
+        </a>
+
+    </aside>
+
+    <div id="overlay" class="overlay"></div>
+
+    <!-- BERANDA -->
+    <main id="home">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <span class="hero-label">WELCOME TO</span>
+
+            <h1>POP PUNK <span>SMM PANEL</span></h1>
+
+            <p>
+                Platform layanan social media marketing
+                dengan proses pemesanan yang mudah dan praktis.
+            </p>
+
+            <a href="#services" class="hero-btn">
+                Lihat Layanan
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+        <!-- STATISTIK -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <i class="fa-solid fa-server"></i>
+                <h3 id="totalServices">-</h3>
+                <p>Total Layanan</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-users"></i>
+                <h3>Member</h3>
+                <p>Pengguna Panel</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Online</h3>
+                <p>Status Panel</p>
+            </div>
+
+        </section>
+
+        <!-- KATEGORI LAYANAN -->
+        <section id="services" class="services">
+
+            <div class="section-heading">
+                <span>EXPLORE</span>
+                <h2>KATEGORI LAYANAN</h2>
+                <p>Pilih platform yang kamu butuhkan.</p>
+            </div>
+
+            <div class="category-list">
+
+                <!-- INSTAGRAM -->
+                <button type="button"
+                    class="category-card"
+                    data-category="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>Followers, Likes & Views</p>
+
+                </button>
+
+                <!-- TIKTOK -->
+                <button type="button"
+                    class="category-card"
+                    data-category="TikTok">
+
+                    <i class="fa-brands fa-tiktok"></i>
+                    <h3>TikTok</h3>
+                    <p>Followers, Likes & Views</p>
+
+                </button>
+
+                <!-- YOUTUBE -->
+                <button type="button"
+                    class="category-card"
+                    data-category="YouTube">
+
+                    <i class="fa-brands fa-youtube"></i>
+                    <h3>YouTube</h3>
+                    <p>Subscribers, Likes & Views</p>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PILIH JENIS LAYANAN -->
+        <section id="categoryPanel" class="services" hidden>
+
+            <div class="section-heading">
+
+                <span>SELECT SERVICE</span>
+
+                <h2 id="selectedCategory">
+                    PILIH JENIS LAYANAN
+                </h2>
+
+                <p>
+                    Pilih jenis layanan yang ingin kamu lihat.
+                </p>
+
+            </div>
+
+            <button type="button" id="backCategory">
+                <i class="fa-solid fa-arrow-left"></i>
+                Kembali ke kategori
+            </button>
+
+            <div class="service-type-list">
+
+                <button type="button"
+                    class="service-type"
+                    data-type="Followers">
+
+                    <i class="fa-solid fa-users"></i>
+                    Followers
+
+                </button>
+
+                <button type="button"
+                    class="service-type"
+                    data-type="Likes">
+
+                    <i class="fa-solid fa-heart"></i>
+                    Likes
+
+                </button>
+
+                <button type="button"
+                    class="service-type"
+                    data-type="Views">
+
+                    <i class="fa-solid fa-eye"></i>
+                    Views
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- DAFTAR LAYANAN -->
+        <section id="serviceListPanel" class="services" hidden>
+
+            <div class="section-heading">
+
+                <span>SERVICE LIST</span>
+
+                <h2 id="serviceListTitle">
+                    DAFTAR LAYANAN
+                </h2>
+
+                <p>
+                    Pilih layanan untuk melihat detail dan harganya.
+                </p>
+
+            </div>
+
+            <div id="serviceList">
+
+                <!-- DAFTAR LAYANAN DARI API AKAN MUNCUL DI SINI -->
+
+                <p>
+                    Daftar layanan akan ditampilkan setelah data
+                    berhasil dimuat.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- DETAIL LAYANAN -->
+        <section id="serviceDetailPanel" class="services" hidden>
+
+            <div class="section-heading">
+
+                <span>SERVICE DETAILS</span>
+
+                <h2>DETAIL LAYANAN</h2>
+
+                <p>
+                    Periksa informasi layanan sebelum memesan.
+                </p>
+
+            </div>
+
+            <div class="service-detail">
+
+                <h3 id="detailName">Nama layanan</h3>
+
+                <p id="detailDescription">
+                    Deskripsi layanan akan muncul di sini.
+                </p>
+
+                <div class="detail-info">
+
+                    <p>
+                        Harga:
+                        <strong id="detailPrice">-</strong>
+                    </p>
+
+                    <p>
+                        Minimal:
+                        <strong id="detailMin">-</strong>
+                    </p>
+
+                    <p>
+                        Maksimal:
+                        <strong id="detailMax">-</strong>
+                    </p>
+
+                    <p>
+                        Estimasi:
+                        <strong id="detailTime">-</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button type="button" id="backServices">
+                <i class="fa-solid fa-arrow-left"></i>
+                Kembali ke layanan
+            </button>
+
+            <!-- FORM PEMESANAN -->
+            <div id="order" class="order-form">
+
+                <h2>FORM PEMESANAN</h2>
+
+                <p>
+                    Login terlebih dahulu untuk melakukan pemesanan.
+                </p>
+
+                <label for="orderTarget">
+                    Link / Username / Target
+                </label>
+
+                <input
+                    type="text"
+                    id="orderTarget"
+                    placeholder="Masukkan link atau username">
+
+                <label for="orderQuantity">
+                    Jumlah Pesanan
+                </label>
+
+                <input
+                    type="number"
+                    id="orderQuantity"
+                    placeholder="Masukkan jumlah"
+                    min="1">
+
+                <label for="orderNote">
+                    Deskripsi Tambahan / Catatan
+                </label>
+
+                <textarea
+                    id="orderNote"
+                    placeholder="Tulis catatan tambahan jika ada..."></textarea>
+
+                <div class="order-summary">
+
+                    <h3>RINGKASAN PESANAN</h3>
+
+                    <p>
+                        Layanan:
+                        <strong id="summaryService">-</strong>
+                    </p>
+
+                    <p>
+                        Target:
+                        <strong id="summaryTarget">-</strong>
+                    </p>
+
+                    <p>
+                        Jumlah:
+                        <strong id="summaryQuantity">-</strong>
+                    </p>
+
+                    <p>
+                        Total Harga:
+                        <strong id="summaryPrice">Rp 0</strong>
+                    </p>
+
+                </div>
+
+                <a href="../form/login.html" class="order-btn">
+                    Login untuk Memesan
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PEMESANAN -->
+        <section class="order-section">
+
+            <h2>SIAP MENINGKATKAN SOSMEDMU?</h2>
+
+            <p>
+                Login terlebih dahulu untuk melakukan pemesanan.
+            </p>
+
+            <a href="../form/login.html" class="order-btn">
+                Mulai Pesan
+            </a>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="contact">
+
+            <h3>♡ POP PUNK MARKET</h3>
+
+            <p>SMM PANEL OFFICIAL</p>
+
+            <p>© 2026 POP PUNK MARKET</p>
+
+        </footer>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="../layanan js/smm.js"></script>
+
+</body>
+</html>

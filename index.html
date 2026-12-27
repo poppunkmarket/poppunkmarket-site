@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>POP PUNK MARKET ♡</title>
+    <meta name="description" content="POP PUNK MARKET - Digital Marketplace">
+    <meta name="keywords" content="Pop Punk Market, SMM Panel, Nokos, Top Up Games">
+
+    <link rel="icon" href="logo/icon.png">
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+
+        <div class="brand">
+            <h2>POP PUNK MARKET ♡</h2>
+        </div>
+
+        <div class="header-actions">
+
+            <button id="notificationBtn" title="Notifikasi">
+                <i class="fa-regular fa-bell"></i>
+            </button>
+
+            <a href="pesanan/riwayat.html" id="cartBtn" title="Riwayat Pesanan">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="login.html" id="profileBtn">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+        <button id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+
+        <div class="sidebar-header">
+            <h3>MENU UTAMA</h3>
+
+            <button id="closeSidebar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Beranda
+            </a>
+
+            <a href="#information">
+                <i class="fa-solid fa-circle-info"></i>
+                Informasi Website
+            </a>
+
+            <a href="#services">
+                <i class="fa-solid fa-layer-group"></i>
+                Layanan Kami
+            </a>
+
+            <!-- DASHBOARD ADMIN -->
+            <a href="dashboard/dashboard%20admin.html"
+               id="dashboardLink"
+               hidden>
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard Admin
+            </a>
+
+            <!-- MENU AKUN -->
+            <a href="login.html">
+                <i class="fa-solid fa-user"></i>
+                Login Akun
+            </a>
+
+            <a href="register.html">
+                <i class="fa-solid fa-user-plus"></i>
+                Pendaftaran
+            </a>
+
+            <!-- MENU SALDO -->
+            <a href="form/saldo.html">
+                <i class="fa-solid fa-wallet"></i>
+                Saldo Saya
+            </a>
+
+            <a href="form/topup.html">
+                <i class="fa-solid fa-circle-plus"></i>
+                Top Up Saldo
+            </a>
+
+            <a href="form/riwayat-saldo.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Riwayat Saldo
+            </a>
+
+            <!-- RIWAYAT PESANAN -->
+            <a href="pesanan/riwayat.html">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Riwayat Pesanan
+            </a>
+
+            <a href="#contact">
+                <i class="fa-solid fa-headset"></i>
+                Hubungi Kami
+            </a>
+
+        </nav>
+
+        <div class="sidebar-settings">
+
+            <h4>PENGATURAN</h4>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+                Mode Terang / Gelap
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- OVERLAY -->
+    <div id="sidebarOverlay"></div>
+
+
+    <!-- KONTEN UTAMA -->
+    <main id="mainContent">
+
+        <!-- HERO -->
+        <section id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    WELCOME TO OUR MARKETPLACE ♡
+                </p>
+
+                <!-- VIDEO ELAINA -->
+                <div class="hero-video">
+
+                    <video
+                        id="logoVideo"
+                        autoplay
+                        loop
+                        playsinline
+                        disablepictureinpicture
+                        controlslist="nodownload nofullscreen noremoteplayback">
+
+                        <source src="vidio/jj elaina.mp4" type="video/mp4">
+
+                        Browser kamu tidak mendukung video.
+
+                    </video>
+
+                    <button id="soundBtn" type="button" onclick="toggleSound()">
+                        <i class="fa-solid fa-volume-xmark"></i>
+                    </button>
+
+                </div>
+
+                <h1>POP PUNK MARKET</h1>
+
+                <p>
+                    Your Trusted Digital Marketplace.
+                    Temukan berbagai layanan digital
+                    dalam satu tempat dengan mudah.
+                </p>
+
+                <a href="#services" class="hero-button">
+                    Jelajahi Layanan
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFIL PENGGUNA -->
+        <section id="userProfile">
+
+            <h2>♡ PROFIL PENGGUNA</h2>
+
+            <div class="profile-card">
+
+                <div class="profile-image">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-info">
+
+                    <h3>Pengunjung</h3>
+
+                    <p>Status: Belum Login</p>
+
+                    <p id="roleStatus">Memeriksa akun...</p>
+
+                    <p>Selamat datang di POP PUNK MARKET!</p>
+
+                </div>
+
+                <div class="profile-actions">
+
+                    <a href="login.html">Login</a>
+
+                    <a href="register.html">Daftar Akun</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMASI WEBSITE -->
+        <section id="information">
+
+            <h2>♡ TENTANG POP PUNK MARKET</h2>
+
+            <div class="information-content">
+
+                <p>
+                    POP PUNK MARKET merupakan platform
+                    marketplace digital yang menyediakan
+                    berbagai macam layanan digital
+                    dalam satu tempat.
+                </p>
+
+                <p>
+                    Kami menghadirkan beberapa kategori
+                    layanan untuk mempermudah pengguna
+                    menemukan kebutuhan digital mereka.
+                </p>
+
+                <p>
+                    Jelajahi berbagai layanan kami dan
+                    nikmati pengalaman berbelanja
+                    yang praktis.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PILIHAN LAYANAN -->
+        <section id="services">
+
+            <h2>♡ PILIH LAYANAN KAMI</h2>
+
+            <p>
+                Silakan pilih kategori layanan
+                yang ingin kamu kunjungi.
+            </p>
+
+            <div class="service-list">
+
+                <!-- SMM PANEL -->
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <h3>SMM PANEL</h3>
+
+                    <p>
+                        Layanan sosial media seperti
+                        Instagram, TikTok dan lainnya.
+                    </p>
+
+                    <a href="layanan%20html/smm.html">
+                        Kunjungi
+                    </a>
+
+                </div>
+
+
+                <!-- NOKOS -->
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+
+                    <h3>NOKOS</h3>
+
+                    <p>
+                        Kategori layanan nomor virtual.
+                    </p>
+
+                    <a href="layanan%20html/nokos.html">
+                        Kunjungi
+                    </a>
+
+                </div>
+
+
+                <!-- TOP UP GAMES -->
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+
+                    <h3>TOP UP GAMES</h3>
+
+                    <p>
+                        Temukan berbagai pilihan
+                        kebutuhan game favoritmu.
+                    </p>
+
+                    <a href="layanan%20html/topup.html">
+                        Kunjungi
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KEUNGGULAN -->
+        <section id="advantages">
+
+            <h2>♡ KENAPA MEMILIH KAMI?</h2>
+
+            <div class="advantage-list">
+
+                <div class="advantage-card">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    <h3>Praktis</h3>
+
+                    <p>
+                        Berbagai layanan tersedia
+                        dalam satu platform.
+                    </p>
+
+                </div>
+
+                <div class="advantage-card">
+
+                    <i class="fa-solid fa-shield-heart"></i>
+
+                    <h3>Pelayanan</h3>
+
+                    <p>
+                        Mengutamakan pelayanan
+                        kepada pelanggan.
+                    </p>
+
+                </div>
+
+                <div class="advantage-card">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <h3>Terpercaya</h3>
+
+                    <p>
+                        Berusaha memberikan
+                        pengalaman terbaik.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KONTAK -->
+        <section id="contact">
+
+            <h2>♡ HUBUNGI KAMI</h2>
+
+            <p>
+                Butuh bantuan atau ingin mengenal
+                POP PUNK MARKET lebih dekat?
+            </p>
+
+            <a href="https://wa.me/6282174907020" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp Customer Service
+            </a>
+
+            <a href="https://www.instagram.com/pop_punk012/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                Instagram @pop_punk012
+            </a>
+
+            <a href="https://www.tiktok.com/@pop_punk06" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+                TikTok @pop_punk06
+            </a>
+
+            <a href="https://whatsapp.com/channel/0029VbDdZBx2UPBGWtn2EY01" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                Saluran WhatsApp
+            </a>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer id="footer">
+
+            <div class="footer-brand">
+
+                <h2>POP PUNK MARKET ♡</h2>
+
+                <p>
+                    Your Trusted Digital Marketplace.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Beranda</a>
+
+                <a href="#information">Tentang Kami</a>
+
+                <a href="#services">Layanan</a>
+
+                <a href="#contact">Kontak</a>
+
+            </div>
+
+            <div class="copyright">
+
+                <p>
+                    © 2026 POP PUNK MARKET.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT VIDEO -->
+    <script>
+
+        const video = document.getElementById("logoVideo");
+        const soundBtn = document.getElementById("soundBtn");
+
+        video.controls = false;
+        video.loop = true;
+        video.muted = true;
+        video.volume = 1;
+
+        function toggleSound() {
+
+            video.muted = !video.muted;
+
+            soundBtn.innerHTML = video.muted
+                ? '<i class="fa-solid fa-volume-xmark"></i>'
+                : '<i class="fa-solid fa-volume-high"></i>';
+
+            if (video.paused) {
+                video.play().catch(() => {});
+            }
+
+        }
+
+        video.play().catch(() => {
+            console.log("Browser belum mengizinkan autoplay.");
+        });
+
+    </script>
+
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="auth.js"></script>
+
+    <!-- JAVASCRIPT UTAMA -->
+    <script src="index.js"></script>
+
+</body>
+</html>

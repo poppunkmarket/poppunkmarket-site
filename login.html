@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - POP PUNK MARKET ♡</title>
+
+    <!-- CSS LOGIN -->
+    <link rel="stylesheet" href="auth.css">
+
+    <!-- SUPABASE LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <h1>♡ POP PUNK MARKET</h1>
+        <p class="subtitle">Selamat datang kembali!</p>
+
+        <!-- FORM LOGIN -->
+        <form id="loginForm">
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Masukkan email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Masukkan password"
+                required
+            >
+
+            <button type="submit" id="loginButton">
+                LOGIN SEKARANG
+            </button>
+
+        </form>
+
+        <!-- LUPA PASSWORD -->
+        <p class="forgot-password">
+            <a href="#" id="forgotPassword">
+                Lupa Password?
+            </a>
+        </p>
+
+        <!-- PESAN -->
+        <p id="message"></p>
+
+        <!-- DAFTAR -->
+        <p class="auth-switch">
+            Belum punya akun?
+            <a href="register.html">Daftar di sini</a>
+        </p>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="auth.js"></script>
+    <script src="login.js"></script>
+
+</body>
+</html>
