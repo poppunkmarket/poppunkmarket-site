@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil Pengguna - POP PUNK MARKET</title>
+
+    <!-- CSS PROFIL -->
+    <link rel="stylesheet" href="profil.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER PROFIL -->
+    <header class="profile-header">
+        <a href="../index.html" class="back-button">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+        <h2>♡ POP PUNK MARKET</h2>
+    </header>
+
+
+    <main class="profile-container">
+
+        <!-- INFORMASI AKUN -->
+        <section class="profile-card">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <h2 id="profileUsername">Memuat...</h2>
+
+            <p id="profileEmail">Memuat email...</p>
+
+            <span id="accountStatus" class="account-status">
+                Memeriksa akun...
+            </span>
+
+        </section>
+
+
+        <!-- IDENTITAS PENGGUNA -->
+        <section class="settings-card">
+
+            <h3>
+                <i class="fa-solid fa-id-card"></i>
+                Identitas Akun
+            </h3>
+
+            <label>USER ID</label>
+
+            <div class="id-container">
+
+                <input type="text" id="userID" readonly>
+
+                <button type="button" id="copyID">
+                    <i class="fa-solid fa-copy"></i>
+                    Salin
+                </button>
+
+            </div>
+
+            <p class="info-text">
+                ID ini merupakan identitas unik akun kamu.
+            </p>
+
+        </section>
+
+
+        <!-- UBAH USERNAME -->
+        <section class="settings-card">
+
+            <h3>
+                <i class="fa-solid fa-user-pen"></i>
+                Nama Pengguna
+            </h3>
+
+            <form id="usernameForm">
+
+                <label>USERNAME BARU</label>
+
+                <input
+                    type="text"
+                    id="newUsername"
+                    placeholder="Masukkan username baru"
+                    minlength="3"
+                    required
+                >
+
+                <button type="submit" id="usernameButton">
+                    Simpan Username
+                </button>
+
+                <p id="usernameMessage" class="message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- UBAH EMAIL -->
+<section class="settings-card">
+
+    <h3>
+        <i class="fa-solid fa-envelope"></i>
+        Alamat Email
+    </h3>
+
+    <!-- FORM EMAIL BARU -->
+    <form id="emailForm">
+
+        <label>EMAIL BARU</label>
+
+        <input
+            type="email"
+            id="newEmail"
+            placeholder="Masukkan email baru"
+            required
+        >
+
+        <button type="submit" id="emailButton">
+            Kirim Kode OTP
+        </button>
+
+        <p id="emailMessage" class="message"></p>
+
+    </form>
+
+    <!-- FORM VERIFIKASI OTP -->
+    <div id="otpVerification" style="display: none;">
+
+        <label>KODE OTP 8 DIGIT</label>
+
+        <input
+            type="text"
+            id="emailOtp"
+            placeholder="Masukkan kode OTP"
+            inputmode="numeric"
+            maxlength="8"
+            autocomplete="one-time-code"
+        >
+
+        <button type="button" id="verifyEmailButton">
+            Verifikasi Email
+        </button>
+
+        <p id="otpMessage" class="message"></p>
+
+    </div>
+
+    <p class="info-text">
+        Kode verifikasi akan dikirim ke alamat email baru kamu.
+    </p>
+
+</section>
+        <!-- UBAH PASSWORD -->
+        <section class="settings-card">
+
+            <h3>
+                <i class="fa-solid fa-lock"></i>
+                Keamanan Password
+            </h3>
+
+            <form id="passwordForm">
+
+                <label>PASSWORD BARU</label>
+
+                <input
+                    type="password"
+                    id="newPassword"
+                    placeholder="Masukkan password baru"
+                    minlength="6"
+                    required
+                >
+
+                <label>ULANGI PASSWORD BARU</label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Ulangi password baru"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit" id="passwordButton">
+                    Ganti Password
+                </button>
+
+                <p id="passwordMessage" class="message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- PENGATURAN KEAMANAN -->
+        <section class="settings-card">
+
+            <h3>
+                <i class="fa-solid fa-shield-halved"></i>
+                Keamanan Akun
+            </h3>
+
+            <div class="security-info">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+                    <strong>Autentikasi Supabase</strong>
+                    <p>
+                        Akun dikelola melalui sistem autentikasi Supabase.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="security-info">
+
+                <i class="fa-solid fa-fingerprint"></i>
+
+                <div>
+                    <strong>Identitas Pengguna</strong>
+                    <p>
+                        Setiap akun memiliki ID pengguna yang unik.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGOUT -->
+        <section class="logout-section">
+
+            <button
+                type="button"
+                id="logoutButton"
+                onclick="bukaModalLogout()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Keluar dari Akun
+
+            </button>
+
+            <a href="../index.html" class="home-link">
+                Kembali ke Beranda
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL KONFIRMASI LOGOUT -->
+    <div
+        id="logoutModal"
+        class="logout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="logoutTitle">
+
+        <div class="logout-box">
+
+            <div class="logout-icon">♡</div>
+
+            <h2 id="logoutTitle">Keluar dari Akun?</h2>
+
+            <p>
+                Apakah kamu yakin ingin keluar
+                dari akun POP PUNK MARKET?
+            </p>
+
+            <div class="logout-actions">
+
+                <button
+                    type="button"
+                    class="btn-batal"
+                    onclick="tutupModalLogout()">
+
+                    Batal
+
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-keluar"
+                    id="confirmLogout">
+
+                    Ya, Keluar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SUPABASE LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- AUTHENTICATION UTAMA -->
+    <script src="../auth.js"></script>
+
+    <!-- JAVASCRIPT PROFIL -->
+    <script src="profil.js"></script>
+
+</body>
+</html>
