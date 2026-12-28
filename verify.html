@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verifikasi Akun - POP PUNK MARKET</title>
+
+    <!-- CSS VERIFIKASI -->
+    <link rel="stylesheet" href="verify.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- HALAMAN VERIFIKASI OTP -->
+    <!-- ================================= -->
+
+    <main class="verify-container">
+
+        <div class="verify-card">
+
+            <!-- LOGO -->
+            <div class="verify-icon">
+                <i class="fa-solid fa-envelope-circle-check"></i>
+            </div>
+
+            <h1>Verifikasi Akun</h1>
+
+            <p class="description">
+                Kami telah mengirimkan kode verifikasi ke email kamu.
+                Masukkan kode tersebut untuk mengaktifkan akun POP PUNK MARKET.
+            </p>
+
+
+            <!-- FORM VERIFIKASI -->
+            <form id="verifyForm">
+
+                <label for="verifyEmail">ALAMAT EMAIL</label>
+
+                <input
+                    type="email"
+                    id="verifyEmail"
+                    placeholder="Masukkan email pendaftaran"
+                    required
+                >
+
+                <label for="verifyCode">KODE OTP 8 DIGIT</label>
+
+                <input
+                    type="text"
+                    id="verifyCode"
+                    placeholder="00000000"
+                    maxlength="8"
+                    inputmode="numeric"
+                    autocomplete="one-time-code"
+                    required
+                >
+
+                <button type="submit" id="verifyButton">
+                    <i class="fa-solid fa-shield-check"></i>
+                    VERIFIKASI SEKARANG
+                </button>
+
+                <p id="verifyMessage" class="message"></p>
+
+            </form>
+
+
+            <!-- KEMBALI KE LOGIN -->
+            <div class="verify-footer">
+                <a href="../login.html">
+                    Kembali ke Login
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================================= -->
+    <!-- HUBUNGKAN SUPABASE -->
+    <!-- ================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- AUTHENTICATION UTAMA -->
+    <script src="../auth.js"></script>
+
+    <!-- JAVASCRIPT VERIFIKASI -->
+    <script src="verify.js"></script>
+
+</body>
+</html>

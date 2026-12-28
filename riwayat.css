@@ -1,0 +1,425 @@
+/* ==========================================
+   POP PUNK MARKET ♡
+   ORDER HISTORY - ELAINA THEME
+========================================== */
+
+:root {
+    --pink: #ff55b8;
+    --hot: #f0189b;
+    --purple: #a855f7;
+    --dark: #160d1d;
+    --dark-card: #24152e;
+    --dark-input: #35203f;
+    --white: #ffffff;
+    --muted: #b9a9c4;
+    --success: #65e6a5;
+    --warning: #ffd166;
+    --danger: #ff6b81;
+    --border: rgba(255, 85, 184, 0.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dark);
+    color: var(--white);
+    font-family: 'Nunito', sans-serif;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #21132b;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.back-button,
+.refresh-button {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--dark-input);
+    color: var(--pink);
+    font-size: 17px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.back-button:hover,
+.refresh-button:hover {
+    background: var(--hot);
+    color: white;
+}
+
+.header-title {
+    flex: 1;
+}
+
+.header-title h2 {
+    color: var(--pink);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+}
+
+.header-title p {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+/* CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px 60px;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.heading-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 85, 184, 0.12);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    color: var(--pink);
+    font-size: 23px;
+}
+
+.page-heading h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.page-heading p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* STATISTICS */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    padding: 20px;
+    background: var(--dark-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.stat-card i {
+    color: var(--pink);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.stat-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.stat-card h3 {
+    font-size: 25px;
+    color: var(--white);
+}
+
+/* FILTER */
+
+.filter-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filter-section h3 {
+    font-size: 17px;
+}
+
+.filter-section h3 i {
+    color: var(--pink);
+    margin-right: 6px;
+}
+
+.filter-section select {
+    padding: 11px 14px;
+    background: var(--dark-input);
+    color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+}
+
+/* ORDER LIST */
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-card {
+    padding: 20px;
+    background: var(--dark-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: 0.2s;
+}
+
+.order-card:hover {
+    border-color: var(--pink);
+    box-shadow: 0 0 15px rgba(255, 85, 184, 0.08);
+}
+
+.order-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.order-id {
+    color: var(--pink);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.order-date {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.order-name {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.order-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.info-item span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.info-item strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.order-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.order-price {
+    color: var(--pink);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.order-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background: rgba(255, 209, 102, 0.12);
+    color: var(--warning);
+}
+
+.status-processing {
+    background: rgba(168, 85, 247, 0.15);
+    color: #c59aff;
+}
+
+.status-success,
+.status-completed {
+    background: rgba(101, 230, 165, 0.12);
+    color: var(--success);
+}
+
+.status-canceled {
+    background: rgba(255, 107, 129, 0.12);
+    color: var(--danger);
+}
+
+/* LOADING */
+
+.loading {
+    padding: 40px 15px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.loading i {
+    color: var(--pink);
+    margin-right: 8px;
+}
+
+/* EMPTY / LOGIN / ERROR */
+
+.empty-state {
+    padding: 50px 20px;
+    text-align: center;
+    background: var(--dark-card);
+    border: 1px dashed var(--border);
+    border-radius: 18px;
+}
+
+.empty-state > i {
+    color: var(--pink);
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.empty-state h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.empty-state a,
+.empty-state button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: var(--hot);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 22px 15px;
+    text-align: center;
+    background: #21132b;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .header {
+        padding: 13px 16px;
+    }
+
+    .container {
+        padding: 25px 15px 45px;
+    }
+
+    .statistics {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 14px 10px;
+    }
+
+    .stat-card span {
+        font-size: 10px;
+    }
+
+    .stat-card h3 {
+        font-size: 21px;
+    }
+
+    .filter-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .filter-section select {
+        width: 100%;
+    }
+
+    .order-card {
+        padding: 16px;
+    }
+
+    .order-info {
+        gap: 15px 10px;
+    }
+
+    .order-name {
+        font-size: 15px;
+    }
+
+    .order-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

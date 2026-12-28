@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Admin - POP PUNK MARKET ♡</title>
+
+    <link rel="stylesheet" href="dashboard admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="dashboard-header">
+        <button id="menuBtn" type="button">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <h2>POP PUNK MARKET ♡</h2>
+
+        <div class="account-info">
+            <span id="accountName">Admin</span>
+            <small id="accountRole">Dashboard</small>
+        </div>
+    </header>
+
+    <!-- OVERLAY -->
+    <div id="overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <h3>MENU DASHBOARD</h3>
+
+            <button id="closeSidebar" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <a href="dashboard admin.html">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+        <a href="#produk">
+            <i class="fa-solid fa-box"></i>
+            Kelola Produk
+        </a>
+
+        <a href="#supplier">
+            <i class="fa-solid fa-server"></i>
+            Kelola Supplier SMM
+        </a>
+
+        <a href="#pesanan">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Kelola Pesanan
+        </a>
+
+        <a href="#pengguna">
+            <i class="fa-solid fa-users"></i>
+            Kelola Pengguna
+        </a>
+
+        <a href="#pengaturan">
+            <i class="fa-solid fa-gear"></i>
+            Pengaturan
+        </a>
+
+        <a href="../index.html">
+            <i class="fa-solid fa-arrow-left"></i>
+            Kembali ke Website
+        </a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-container">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <div class="welcome-card">
+                <h1>Dashboard Admin ♡</h1>
+                <p>Selamat datang di panel pengelolaan POP PUNK MARKET.</p>
+            </div>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <i class="fa-solid fa-box"></i>
+                    <h3>Total Produk</h3>
+                    <p id="totalProduk">0</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <i class="fa-solid fa-server"></i>
+                    <h3>Supplier SMM</h3>
+                    <p>Panel SMM Indonesia</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <h3>Status Akun</h3>
+                    <p id="statusAkun">Admin</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KELOLA PRODUK -->
+        <section id="produk" class="content-section">
+
+            <div class="section-heading">
+                <h2>
+                    <i class="fa-solid fa-box"></i>
+                    Kelola Produk
+                </h2>
+
+                <p>Atur produk POP PUNK MARKET.</p>
+            </div>
+
+            <button id="btnTambahProduk" type="button">
+                <i class="fa-solid fa-plus"></i>
+                Tambah Produk
+            </button>
+
+            <div class="product-filter">
+                <input
+                    type="search"
+                    id="cariProduk"
+                    placeholder="Cari nama produk..."
+                >
+
+                <select id="filterKategori">
+                    <option value="">Semua Kategori</option>
+                </select>
+            </div>
+
+            <div class="product-list">
+
+                <h3>Daftar Produk</h3>
+
+                <p id="jumlahProduk">0 Produk</p>
+
+                <div id="daftarProduk">
+                    Memuat produk...
+                </div>
+
+            </div>
+
+            <!-- FORM PRODUK -->
+            <div id="formProduk" style="display: none;">
+
+                <h3>Tambah / Edit Produk</h3>
+
+                <form id="produkForm">
+
+                    <label for="namaProduk">Nama Produk</label>
+                    <input
+                        type="text"
+                        id="namaProduk"
+                        placeholder="Masukkan nama produk"
+                        required
+                    >
+
+                    <label for="kategoriProduk">Kategori</label>
+                    <input
+                        type="text"
+                        id="kategoriProduk"
+                        placeholder="Contoh: Instagram, TikTok, Roblox"
+                        required
+                    >
+
+                    <label for="serviceId">Service ID</label>
+                    <input
+                        type="text"
+                        id="serviceId"
+                        placeholder="Masukkan Service ID jika ada"
+                    >
+
+                    <label for="hargaProduk">Harga Jual (Rp)</label>
+                    <input
+                        type="number"
+                        id="hargaProduk"
+                        placeholder="Contoh: 5000"
+                        min="0"
+                        required
+                    >
+
+                    <label for="deskripsiProduk">Deskripsi</label>
+                    <textarea
+                        id="deskripsiProduk"
+                        placeholder="Deskripsi produk..."
+                    ></textarea>
+
+                    <label for="gambarProduk">URL Gambar</label>
+                    <input
+                        type="url"
+                        id="gambarProduk"
+                        placeholder="https://contoh.com/gambar.jpg"
+                    >
+
+                    <div class="form-actions">
+                        <button type="submit">
+                            Simpan Produk
+                        </button>
+
+                        <button
+                            type="button"
+                            id="btnBatalProduk"
+                        >
+                            Batal
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- KELOLA SUPPLIER SMM -->
+        <section id="supplier" class="content-section">
+
+            <div class="section-heading">
+                <h2>
+                    <i class="fa-solid fa-server"></i>
+                    Kelola Supplier SMM
+                </h2>
+
+                <p>
+                    Pilih layanan supplier dan atur harga jual POP PUNK MARKET.
+                </p>
+            </div>
+
+            <div class="supplier-information">
+                <h3>Panel SMM Indonesia</h3>
+                <p>Daftar layanan tersimpan di database supplier_services.</p>
+            </div>
+
+            <div class="supplier-tools">
+
+                <input
+                    type="search"
+                    id="cariSupplier"
+                    placeholder="Cari nama layanan atau Service ID..."
+                >
+
+                <select id="filterKategoriSupplier">
+                    <option value="">Semua Kategori</option>
+                </select>
+
+                <button id="btnMuatSupplier" type="button">
+                    <i class="fa-solid fa-rotate"></i>
+                    Muat Ulang
+                </button>
+
+            </div>
+
+            <div class="supplier-summary">
+                <h3>Daftar Layanan Supplier</h3>
+                <p id="jumlahSupplier">Memuat layanan...</p>
+            </div>
+
+            <div id="daftarSupplier">
+                <p>Menunggu data supplier...</p>
+            </div>
+
+        </section>
+
+        <!-- KELOLA PESANAN -->
+        <section id="pesanan" class="content-section">
+
+            <div class="section-heading">
+                <h2>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Kelola Pesanan
+                </h2>
+
+                <p>Kelola pesanan pelanggan POP PUNK MARKET.</p>
+            </div>
+
+            <div id="daftarPesanan">
+                Fitur pesanan akan ditambahkan.
+            </div>
+
+        </section>
+
+        <!-- KELOLA PENGGUNA -->
+        <section id="pengguna" class="content-section">
+
+            <div class="section-heading">
+                <h2>
+                    <i class="fa-solid fa-users"></i>
+                    Kelola Pengguna
+                </h2>
+
+                <p>Kelola akun pengguna website.</p>
+            </div>
+
+            <div id="daftarPengguna">
+                Fitur pengguna akan ditambahkan.
+            </div>
+
+        </section>
+
+        <!-- PENGATURAN -->
+        <section id="pengaturan" class="content-section">
+
+            <div class="section-heading">
+                <h2>
+                    <i class="fa-solid fa-gear"></i>
+                    Pengaturan
+                </h2>
+
+                <p>Pengaturan Dashboard POP PUNK MARKET.</p>
+            </div>
+
+            <div id="pengaturanDashboard">
+                Pengaturan akan ditambahkan.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- AUTH -->
+    <script src="../auth.js"></script>
+
+    <!-- DASHBOARD JAVASCRIPT -->
+    <script src="dashboard admin.js"></script>
+
+</body>
+</html>

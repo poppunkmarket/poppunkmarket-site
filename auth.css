@@ -1,0 +1,180 @@
+
+/* ==========================================
+   POP PUNK MARKET - AUTH STYLE
+   Theme: Pink • Purple • Dark
+========================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WARNA WEBSITE */
+:root {
+    --pink: #ff55b8;
+    --hot: #f0189b;
+    --purple: #a855f7;
+    --dark: #170d20;
+    --card: #26152f;
+    --white: #ffffff;
+    --gray: #c5b5cc;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: var(--white);
+
+    background:
+        radial-gradient(circle at top left, #702b83, transparent 45%),
+        radial-gradient(circle at bottom right, #a72d83, transparent 40%),
+        var(--dark);
+}
+
+/* CONTAINER */
+.auth-container {
+    width: 100%;
+    max-width: 410px;
+    padding: 32px 25px;
+    border-radius: 22px;
+
+    background: rgba(38, 21, 47, 0.96);
+
+    border: 1px solid rgba(255, 85, 184, 0.3);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.4),
+        0 0 25px rgba(255, 85, 184, 0.12);
+}
+
+/* LOGO */
+.auth-container h1 {
+    text-align: center;
+    font-size: 23px;
+    color: var(--pink);
+    margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.subtitle {
+    text-align: center;
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* LABEL */
+label {
+    display: block;
+    margin: 17px 0 8px;
+    font-size: 13px;
+    color: #f4c8e8;
+    font-weight: bold;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 11px;
+    outline: none;
+
+    background: #170d20;
+    color: white;
+
+    border: 1px solid #54365e;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+input:focus {
+    border-color: var(--pink);
+    box-shadow: 0 0 10px rgba(255, 85, 184, 0.2);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        110deg,
+        var(--hot),
+        var(--purple)
+    );
+
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* BUTTON DISABLED */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MESSAGE */
+#message {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    color: #ff9ed5;
+    overflow-wrap: anywhere;
+}
+
+/* LOGIN / REGISTER LINK */
+.auth-switch {
+    margin-top: 25px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.auth-switch a {
+    color: var(--pink);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 400px) {
+    .auth-container {
+        padding: 27px 20px;
+    }
+
+    .auth-container h1 {
+        font-size: 20px;
+    }
+}
+
+/* ==========================================
+   END AUTH STYLE
+========================================== */

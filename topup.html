@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Up Saldo | POP PUNK MARKET</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #160f20;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.header a {
+    color: #ff69c5;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+.card {
+    background: #241a30;
+    border: 1px solid #493455;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    background: #160f20;
+    color: white;
+    border: 1px solid #68416d;
+    border-radius: 12px;
+    font-size: 17px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff54b8;
+    box-shadow: 0 0 0 2px #ff54b833;
+}
+
+/* NOTIFIKASI CUSTOM */
+#notice {
+    display: none;
+    margin-top: 12px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    border: 1px solid;
+    animation: noticeIn 0.25s ease;
+}
+
+#notice.show {
+    display: block;
+}
+
+#notice.error {
+    background: #391d36;
+    border-color: #ff54b8;
+    color: #ffb8e1;
+}
+
+#notice.success {
+    background: #29203d;
+    border-color: #a66bff;
+    color: #d8baff;
+}
+
+#notice.info-notice {
+    background: #30213d;
+    border-color: #68416d;
+    color: #e5c7ff;
+}
+
+@keyframes noticeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.quick-title {
+    margin: 18px 0 12px;
+    font-size: 14px;
+}
+
+.quick-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.quick-btn {
+    padding: 13px 5px;
+    background: #30213d;
+    border: 1px solid #493455;
+    border-radius: 11px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quick-btn.active {
+    border: 2px solid #ff54b8;
+    background: #51264f;
+    color: #ffb8e1;
+}
+
+.methods {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.method {
+    background: #30213d;
+    border: 2px solid #493455;
+    padding: 17px 10px;
+    border-radius: 13px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.method.active {
+    border-color: #ff54b8;
+    background: #51264f;
+}
+
+.method i {
+    display: block;
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+button.submit {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(90deg,#ff54b8,#9146d8);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.info {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+@media(max-width:350px) {
+    .quick-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <a href="saldo.html">←</a>
+        <h2>Top Up Saldo ♡</h2>
+    </div>
+
+    <!-- NOMINAL -->
+    <div class="card">
+
+        <h3>Masukkan Nominal</h3>
+
+        <input
+            type="number"
+            id="amount"
+            placeholder="Minimal Rp5.000"
+            min="5000"
+            max="100000"
+            step="1000"
+        >
+
+        <!-- NOTIFIKASI DI BAWAH NOMINAL -->
+        <div id="notice" role="status" aria-live="polite"></div>
+
+        <p class="quick-title">⚡ TOP UP CEPAT</p>
+
+        <div class="quick-options">
+
+            <button class="quick-btn" data-value="10000" type="button">
+                Rp10.000
+            </button>
+
+            <button class="quick-btn" data-value="20000" type="button">
+                Rp20.000
+            </button>
+
+            <button class="quick-btn" data-value="30000" type="button">
+                Rp30.000
+            </button>
+
+            <button class="quick-btn" data-value="50000" type="button">
+                Rp50.000
+            </button>
+
+            <button class="quick-btn" data-value="100000" type="button">
+                Rp100.000
+            </button>
+
+        </div>
+
+        <p class="info">
+            Minimal Top Up: Rp5.000<br>
+            Maksimal Top Up: Rp100.000
+        </p>
+
+    </div>
+
+    <!-- METODE -->
+    <div class="card">
+
+        <h3>Pilih Metode Pembayaran</h3>
+
+        <div class="methods">
+
+            <button class="method" data-method="QRIS" type="button">
+                <i>▦</i>
+                QRIS
+            </button>
+
+            <button class="method" data-method="E-Wallet" type="button">
+                <i>▣</i>
+                E-Wallet
+            </button>
+
+            <button class="method" data-method="Bank" type="button">
+                <i>▤</i>
+                Transfer Bank
+            </button>
+
+            <button class="method" data-method="All Payment" type="button">
+                <i>💳</i>
+                All Payment
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RINGKASAN -->
+    <div class="card">
+
+        <h3>Ringkasan Top Up</h3>
+
+        <p id="summaryAmount">Nominal: Rp0</p>
+
+        <p id="summaryMethod" style="margin-top:12px">
+            Metode: Belum dipilih
+        </p>
+
+    </div>
+
+    <button class="submit" type="button" onclick="createTopup()">
+        LANJUTKAN TOP UP
+    </button>
+
+    <p class="info">
+        ♡ POP PUNK MARKET<br>
+        Pembayaran otomatis tersedia setelah integrasi
+        payment gateway dan backend.
+    </p>
+
+</div>
+
+<script>
+
+const amount = document.getElementById("amount");
+const summaryAmount = document.getElementById("summaryAmount");
+const summaryMethod = document.getElementById("summaryMethod");
+const notice = document.getElementById("notice");
+
+let selectedMethod = "";
+
+function formatRupiah(value) {
+    return "Rp" + value.toLocaleString("id-ID");
+}
+
+// NOTIFIKASI CUSTOM
+function showNotice(message, type = "info-notice") {
+    notice.textContent = message;
+    notice.className = "show " + type;
+}
+
+function hideNotice() {
+    notice.textContent = "";
+    notice.className = "";
+}
+
+// INPUT NOMINAL
+amount.addEventListener("input", function() {
+
+    const value = Number(amount.value) || 0;
+
+    summaryAmount.textContent =
+        "Nominal: " + formatRupiah(value);
+
+    document.querySelectorAll(".quick-btn").forEach(btn => {
+        btn.classList.toggle(
+            "active",
+            Number(btn.dataset.value) === value
+        );
+    });
+
+    hideNotice();
+
+});
+
+// TOP UP CEPAT
+document.querySelectorAll(".quick-btn").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        amount.value = this.dataset.value;
+
+        amount.dispatchEvent(new Event("input"));
+
+    });
+
+});
+
+// PILIH METODE
+document.querySelectorAll(".method").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        document.querySelectorAll(".method").forEach(item => {
+            item.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        selectedMethod = this.dataset.method;
+
+        summaryMethod.textContent =
+            "Metode: " + selectedMethod;
+
+        hideNotice();
+
+    });
+
+});
+
+// VALIDASI TOP UP
+function createTopup() {
+
+    const value = Number(amount.value);
+
+    if (!amount.value || !Number.isFinite(value)) {
+        showNotice("⚠️ Masukkan nominal Top Up terlebih dahulu!", "error");
+        amount.focus();
+        return;
+    }
+
+    if (value < 5000) {
+        showNotice("⚠️ Minimal Top Up adalah Rp5.000. Silakan masukkan nominal yang sesuai.", "error");
+        amount.focus();
+        return;
+    }
+
+    if (value > 100000) {
+        showNotice("⚠️ Maksimal Top Up adalah Rp100.000. Silakan kurangi nominal.", "error");
+        amount.focus();
+        return;
+    }
+
+    if (!selectedMethod) {
+        showNotice("⚠️ Silakan pilih metode pembayaran terlebih dahulu.", "error");
+        return;
+    }
+
+    showNotice(
+        "♡ Simulasi Top Up berhasil dibuat! " +
+        formatRupiah(value) +
+        " melalui " + selectedMethod +
+        ". Pembayaran asli belum tersedia karena payment gateway belum terhubung.",
+        "success"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
